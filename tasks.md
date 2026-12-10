@@ -13,7 +13,7 @@
 |---|---|---|---|---|
 | Fase 1 | Definición SDD inicial (project-rules, spec, plan, tasks) | 10 dic | Completado | 100 % |
 | Fase 2 | Configuración del proyecto, navegación y UI base | 11 – 12 dic | En progreso | 43 % |
-| Fase 3 | Implementación de lógica, servicios y base de datos | 13 – 15 dic | Pendiente | 0 % |
+| Fase 3 | Implementación de lógica, servicios y base de datos | 13 – 15 dic | En progreso | 31 % |
 | Fase 4 | Pruebas, despliegue y ajustes finales | 16 – 17 dic | Pendiente | 0 % |
 
 ---
@@ -52,11 +52,11 @@
 ## Fase 3 — Lógica, servicios y base de datos
 
 **Autenticación (RF-01, RF-08)**
-- [ ] T-19 Implementar `authService` y `AuthContext`
-- [ ] T-20 Registro: crear usuario en Auth y documento en `usuarios`
-- [ ] T-21 Login con redirección según rol
-- [ ] T-22 Validaciones de formularios y mensajes de error en español
-- [ ] T-23 Perfil: ver y editar datos, cerrar sesión
+- [x] T-19 Implementar `authService` y `AuthContext`
+- [x] T-20 Registro: crear usuario en Auth y documento en `usuarios`
+- [x] T-21 Login con redirección según rol
+- [x] T-22 Validaciones de formularios y mensajes de error en español
+- [x] T-23 Perfil: ver y editar datos, cerrar sesión
 
 **Paquetes (RF-02, RF-03, RF-06)**
 - [ ] T-24 Implementar `paquetesService`

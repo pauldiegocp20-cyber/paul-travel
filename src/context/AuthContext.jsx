@@ -1,27 +1,23 @@
-import { createContext, useContext, useState } from 'react'
+import { createContext, useContext, useEffect, useState } from 'react'
+import { escucharSesion } from '../services/authService'
 
 const AuthContext = createContext(null)
 
 /**
- * Proveedor de sesión base para la navegación en Fase 2.
- * TODO (T-19): conectar con authService y Firebase Authentication.
+ * Proveedor de sesión conectado a Firebase Authentication y Firestore vía `authService`.
  */
 export function AuthProvider({ children }) {
   const [usuario, setUsuario] = useState(null)
-  const cargando = false
+  const [cargando, setCargando] = useState(true)
 
-  // Temporal para probar rutas protegidas y navegación por rol antes de T-19
-  const entrarVistaPrevia = (rol) => {
-    setUsuario({
-      uid: `preview-${rol}`,
-      nombre: rol === 'admin' ? 'Administrador (Demo)' : 'Turista (Demo)',
-      rol,
+  useEffect(() => {
+    const cancelarSuscripcion = escucharSesion((perfil) => {
+      setUsuario(perfil)
+      setCargando(false)
     })
-  }
 
-  const salirVistaPrevia = () => {
-    setUsuario(null)
-  }
+    return () => cancelarSuscripcion()
+  }, [])
 
   return (
     <AuthContext.Provider
@@ -29,8 +25,7 @@ export function AuthProvider({ children }) {
         usuario,
         rol: usuario?.rol ?? null,
         cargando,
-        entrarVistaPrevia,
-        salirVistaPrevia,
+        establecerUsuario: setUsuario,
       }}
     >
       {children}
