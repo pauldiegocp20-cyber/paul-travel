@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 480" role="img" aria-label="Laguna Humantay">
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#12305A" />
+      <stop offset="100%" stop-color="#1788B5" />
+    </linearGradient>
+  </defs>
+  <rect width="800" height="480" fill="url(#sky)" />
+  <path d="M0 320 L180 140 L340 270 L530 105 L710 250 L800 185 L800 480 L0 480 Z" fill="#E2E8F0" />
+  <path d="M0 350 L190 190 L355 300 L540 160 L800 350 L800 480 L0 480 Z" fill="#5B6B7F" opacity="0.85" />
+  <ellipse cx="400" cy="405" rx="340" ry="62" fill="#1788B5" />
+  <ellipse cx="400" cy="408" rx="260" ry="40" fill="#2E9E6B" opacity="0.45" />
+  <rect x="40" y="40" width="165" height="34" rx="17" fill="#FFFFFF" opacity="0.9" />
+  <text x="122" y="62" text-anchor="middle" font-family="Montserrat, sans-serif" font-size="14" font-weight="700" fill="#12305A">HUMANTAY</text>
+</svg>

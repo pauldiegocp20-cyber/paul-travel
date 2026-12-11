@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 480" role="img" aria-label="Montaña de 7 Colores">
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#12305A" />
+      <stop offset="100%" stop-color="#1788B5" />
+    </linearGradient>
+  </defs>
+  <rect width="800" height="480" fill="url(#sky)" />
+  <circle cx="640" cy="95" r="36" fill="#F4A12D" />
+  <path d="M0 480 L220 180 L410 290 L610 155 L800 360 L800 480 Z" fill="#D64545" />
+  <path d="M80 480 L260 235 L430 330 L620 205 L800 400 L800 480 Z" fill="#F4A12D" />
+  <path d="M160 480 L300 285 L460 365 L640 255 L800 435 L800 480 Z" fill="#2E9E6B" />
+  <path d="M250 480 L360 340 L520 400 L690 315 L800 465 L800 480 Z" fill="#1788B5" />
+  <rect x="40" y="40" width="160" height="34" rx="17" fill="#FFFFFF" opacity="0.9" />
+  <text x="120" y="62" text-anchor="middle" font-family="Montserrat, sans-serif" font-size="14" font-weight="700" fill="#12305A">VINICUNCA</text>
+</svg>

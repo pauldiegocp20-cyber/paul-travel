@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 480" role="img" aria-label="Choquequirao Trek">
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#12305A" />
+      <stop offset="100%" stop-color="#F4A12D" stop-opacity="0.7" />
+    </linearGradient>
+  </defs>
+  <rect width="800" height="480" fill="url(#sky)" />
+  <circle cx="400" cy="145" r="52" fill="#F4A12D" />
+  <path d="M0 330 L210 170 L390 295 L590 155 L800 320 L800 480 L0 480 Z" fill="#12305A" opacity="0.9" />
+  <path d="M0 390 L260 265 L450 370 L660 250 L800 365 L800 480 L0 480 Z" fill="#2E9E6B" />
+  <rect x="40" y="40" width="165" height="34" rx="17" fill="#FFFFFF" opacity="0.9" />
+  <text x="122" y="62" text-anchor="middle" font-family="Montserrat, sans-serif" font-size="14" font-weight="700" fill="#12305A">APURÍMAC</text>
+</svg>

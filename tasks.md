@@ -13,7 +13,7 @@
 |---|---|---|---|---|
 | Fase 1 | Definición SDD inicial (project-rules, spec, plan, tasks) | 10 dic | Completado | 100 % |
 | Fase 2 | Configuración del proyecto, navegación y UI base | 11 – 12 dic | En progreso | 43 % |
-| Fase 3 | Implementación de lógica, servicios y base de datos | 13 – 15 dic | En progreso | 31 % |
+| Fase 3 | Implementación de lógica, servicios y base de datos | 13 – 15 dic | En progreso | 63 % |
 | Fase 4 | Pruebas, despliegue y ajustes finales | 16 – 17 dic | Pendiente | 0 % |
 
 ---
@@ -59,11 +59,11 @@
 - [x] T-23 Perfil: ver y editar datos, cerrar sesión
 
 **Paquetes (RF-02, RF-03, RF-06)**
-- [ ] T-24 Implementar `paquetesService`
-- [ ] T-25 Cargar datos iniciales (6 paquetes) con `seedService`
-- [ ] T-26 Home: tarjetas, búsqueda por texto y filtros de categoría y precio
-- [ ] T-27 Pantalla de detalle con itinerario
-- [ ] T-28 Admin: listado, crear, editar, eliminar y activar/desactivar paquetes
+- [x] T-24 Implementar `paquetesService`
+- [x] T-25 Cargar datos iniciales (6 paquetes) con `seedService`
+- [x] T-26 Home: tarjetas, búsqueda por texto y filtros de categoría y precio
+- [x] T-27 Pantalla de detalle con itinerario
+- [x] T-28 Admin: listado, crear, editar, eliminar y activar/desactivar paquetes
 
 **Reservas (RF-04, RF-05, RF-07)**
 - [ ] T-29 Implementar `reservasService` (total, validaciones RN-01 a RN-04)

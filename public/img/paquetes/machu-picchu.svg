@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 480" role="img" aria-label="Machu Picchu Clásico">
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#12305A" />
+      <stop offset="65%" stop-color="#1788B5" />
+      <stop offset="100%" stop-color="#F5F9FC" />
+    </linearGradient>
+  </defs>
+  <rect width="800" height="480" fill="url(#sky)" />
+  <circle cx="650" cy="105" r="46" fill="#F4A12D" opacity="0.95" />
+  <path d="M0 360 L190 165 L355 295 L535 125 L800 340 L800 480 L0 480 Z" fill="#0F284A" opacity="0.85" />
+  <path d="M0 390 L250 220 L440 330 L640 200 L800 370 L800 480 L0 480 Z" fill="#2E9E6B" opacity="0.85" />
+  <path d="M210 380 L250 320 L330 320 L365 380 Z" fill="#E2E8F0" opacity="0.9" />
+  <path d="M270 380 L285 335 L315 335 L325 380 Z" fill="#CBD5E1" />
+  <rect x="40" y="40" width="160" height="34" rx="17" fill="#FFFFFF" opacity="0.9" />
+  <text x="120" y="62" text-anchor="middle" font-family="Montserrat, sans-serif" font-size="14" font-weight="700" fill="#12305A">CUSCO · PERÚ</text>
+</svg>
