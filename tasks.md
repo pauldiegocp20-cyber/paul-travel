@@ -13,7 +13,7 @@
 |---|---|---|---|---|
 | Fase 1 | Definición SDD inicial (project-rules, spec, plan, tasks) | 10 dic | Completado | 100 % |
 | Fase 2 | Configuración del proyecto, navegación y UI base | 11 – 12 dic | En progreso | 43 % |
-| Fase 3 | Implementación de lógica, servicios y base de datos | 13 – 15 dic | En progreso | 63 % |
+| Fase 3 | Implementación de lógica, servicios y base de datos | 13 – 15 dic | En progreso | 88 % |
 | Fase 4 | Pruebas, despliegue y ajustes finales | 16 – 17 dic | Pendiente | 0 % |
 
 ---
@@ -66,10 +66,10 @@
 - [x] T-28 Admin: listado, crear, editar, eliminar y activar/desactivar paquetes
 
 **Reservas (RF-04, RF-05, RF-07)**
-- [ ] T-29 Implementar `reservasService` (total, validaciones RN-01 a RN-04)
-- [ ] T-30 Pantalla Reservar con cálculo de total en vivo
-- [ ] T-31 Mis reservas con cancelación de pendientes
-- [ ] T-32 Admin: listado de reservas, filtro por estado, confirmar y rechazar
+- [x] T-29 Implementar `reservasService` (total, validaciones RN-01 a RN-04)
+- [x] T-30 Pantalla Reservar con cálculo de total en vivo
+- [x] T-31 Mis reservas con cancelación de pendientes
+- [x] T-32 Admin: listado de reservas, filtro por estado, confirmar y rechazar
 
 **Seguridad**
 - [ ] T-33 Escribir y publicar `firestore.rules`
